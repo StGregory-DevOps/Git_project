@@ -1,1 +1,1 @@
-Hello GIT
+Hello GIT.I'm testing git diff command!

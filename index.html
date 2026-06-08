@@ -3,44 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DevOps Практика</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #1e1e2e;
-            color: #cdd6f4;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-        .card {
-            background-color: #313244;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            text-align: center;
-            border: 2px solid #cba6f7;
-        }
-        h1 { color: #a6e3a1; margin-bottom: 10px; }
-        p { color: #bac2de; font-size: 1.1rem; }
-        .status {
-            background-color: #f38ba8;
-            color: #11111b;
-            padding: 5px 10px;
-            border-radius: 5px;
-            font-weight: bold;
-            display: inline-block;
-            margin-top: 15px;
-        }
-    </style>
-</head>
-<body>
-    <div class="card">
-        <h1>Сайт успешно запущен!</h1>
-        <p>Этот проект был доставлен на сервер через Git руками будущего DevOps-мастера.</p>
-        <div class="status">Статус: В деплое</div>
+    <title>DevOps Проект</title>
     <style>
         body {
             background-color: #0d1117;
@@ -52,59 +15,68 @@
             justify-content: center;
             height: 100vh;
             margin: 0;
+            background: linear-gradient(135deg, #1f242c, #161b22);
         }
         .card {
-            background: linear-gradient(145deg, #1f242c, #161b22);
+            background: linear-gradient(145deg, #21262d, #161b22);
             border: 2px solid #58a6ff;
-            border-radius: 16px;
-            padding: 30px;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
             text-align: center;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
-            max-width: 450px;
-            margin-bottom: 20px;
+            max-width: 500px;
+            width: 90%;
         }
         h1 {
             color: #58a6ff;
-            margin-top: 0;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
         }
-        .status-btn {
-            background-color: #ff79c6;
-            color: #282a36;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 8px;
+        p {
+            font-size: 1.1rem;
+            color: #8b949e;
+            line-height: 1.6;
+        }
+        .status {
+            background-color: #f78166;
+            color: #ffffff;
+            padding: 6px 16px;
+            border-radius: 20px;
             font-weight: bold;
-            cursor: pointer;
-            box-shadow: 0 4px 14px rgba(255, 121, 198, 0.4);
+            display: inline-block;
+            margin: 20px 0;
+            font-size: 0.9rem;
         }
         .metrics {
-            margin-top: 25px;
-            border-top: 1px dashed #30363d;
-            padding-top: 15px;
             text-align: left;
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 25px;
+            border-left: 4px dashed #30363d;
         }
         .metric-item {
             font-family: 'Courier New', Courier, monospace;
-            font-size: 14px;
-            margin: 8px 0;
-            color: #7ee787;
+            margin: 10px 0;
+            font-size: 1.05rem;
         }
         .action-btn {
-            background-color: #238636;
-            color: #ffffff;
-            border: none;
+            background: transparent;
+            color: #58a6ff;
+            border: 2px solid #58a6ff;
             padding: 12px 24px;
             border-radius: 8px;
-            font-weight: bold;
             cursor: pointer;
+            font-weight: bold;
             margin-top: 20px;
             transition: all 0.3s ease;
-            box-shadow: 0 4px 12px rgba(35, 134, 54, 0.3);
+            width: 100%;
         }
         .action-btn:hover {
-            background-color: #2ea043;
-            box-shadow: 0 6px 20px rgba(46, 160, 67, 0.5);
-            transform: translateY(-2px);
+            background: #238636;
+            color: white;
+            border-color: #238636;
+            box-shadow: 0 0 15px rgba(35, 134, 54, 0.5);
         }
     </style>
 </head>
@@ -112,13 +84,13 @@
 
     <div class="card">
         <h1>Сайт успешно запущен!</h1>
-        <p>Этот проект был доставлен на server через Git руками будущего DevOps-мастера.</p>
-        <button class="status-btn">Статус: В деплое</button>
-
+        <p>Этот проект был доставлен на сервер через Git руками будущего DevOps-мастера.</p>
+        <div class="status">Статус: В деплое</div>
+        
         <div class="metrics">
-            <div class="metric-item">[✔] Nginx Service: ACTIVE</div>
-            <div class="metric-item">[✔] CPU Usage: 12%</div>
-            <div class="metric-item">[✔] RAM Free: 1.4 GB</div>
+            <div class="metric-item">[✓] Nginx Service: <span style="color: #56d364; font-weight: bold;">ACTIVE</span></div>
+            <div class="metric-item">[✓] CPU Usage: <span style="color: #79c0ff;">12%</span></div>
+            <div class="metric-item">[✓] RAM Free: <span style="color: #79c0ff;">1,4 GB</span></div>
         </div>
 
         <button class="action-btn" onclick="alert('Логи очищены, контейнеры перезапущены!')">Перезапустить систему</button>

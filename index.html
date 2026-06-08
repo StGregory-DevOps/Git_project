@@ -41,6 +41,88 @@
         <h1>Сайт успешно запущен!</h1>
         <p>Этот проект был доставлен на сервер через Git руками будущего DevOps-мастера.</p>
         <div class="status">Статус: В деплое</div>
+    <style>
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: linear-gradient(145deg, #1f242c, #161b22);
+            border: 2px solid #58a6ff;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            max-width: 450px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #58a6ff;
+            margin-top: 0;
+        }
+        .status-btn {
+            background-color: #ff79c6;
+            color: #282a36;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(255, 121, 198, 0.4);
+        }
+        .metrics {
+            margin-top: 25px;
+            border-top: 1px dashed #30363d;
+            padding-top: 15px;
+            text-align: left;
+        }
+        .metric-item {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+            margin: 8px 0;
+            color: #7ee787;
+        }
+        .action-btn {
+            background-color: #238636;
+            color: #ffffff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(35, 134, 54, 0.3);
+        }
+        .action-btn:hover {
+            background-color: #2ea043;
+            box-shadow: 0 6px 20px rgba(46, 160, 67, 0.5);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Сайт успешно запущен!</h1>
+        <p>Этот проект был доставлен на server через Git руками будущего DevOps-мастера.</p>
+        <button class="status-btn">Статус: В деплое</button>
+
+        <div class="metrics">
+            <div class="metric-item">[✔] Nginx Service: ACTIVE</div>
+            <div class="metric-item">[✔] CPU Usage: 12%</div>
+            <div class="metric-item">[✔] RAM Free: 1.4 GB</div>
+        </div>
+
+        <button class="action-btn" onclick="alert('Логи очищены, контейнеры перезапущены!')">Перезапустить систему</button>
     </div>
+
 </body>
 </html>
